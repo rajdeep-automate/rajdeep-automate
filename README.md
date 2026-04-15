@@ -1,4 +1,4 @@
-# ⚡ rajdeep-automate | AI Systems Architect
+# ⚡ Rajdeep-automate | AI Systems Architect
 
 Building high-leverage AI agents and autonomous workflows to scale operations to 7-8 figures. 
 
